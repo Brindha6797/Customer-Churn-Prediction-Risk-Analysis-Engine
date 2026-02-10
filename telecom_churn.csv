@@ -1,0 +1,11 @@
+customerID,gender,SeniorCitizen,Partner,Dependents,tenure,PhoneService,MultipleLines,InternetService,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies,Contract,PaperlessBilling,PaymentMethod,MonthlyCharges,TotalCharges,Churn
+C001,Female,0,Yes,No,1,Yes,No,DSL,Yes,No,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,29.85,29.85,No
+C002,Male,1,No,No,34,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,No,One year,No,Mailed check,56.95,1889.5,No
+C003,Female,0,Yes,Yes,2,No,No phone service,DSL,Yes,No,Yes,No,No,Yes,Month-to-month,Yes,Bank transfer,53.85,108.15,Yes
+C004,Male,0,No,No,45,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,No,Two year,No,Credit card,42.3,1840.75,No
+C005,Female,1,Yes,Yes,5,No,No phone service,DSL,Yes,No,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,70.7,353.0,Yes
+C006,Male,0,No,No,22,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,No,One year,No,Mailed check,89.1,1949.4,No
+C007,Female,1,Yes,Yes,10,Yes,No,DSL,Yes,No,Yes,No,No,Yes,Month-to-month,Yes,Bank transfer,30.2,302.0,Yes
+C008,Male,0,No,No,28,No,No phone service,Fiber optic,No,Yes,No,Yes,Yes,No,Two year,No,Credit card,99.65,2780.2,No
+C009,Female,0,Yes,Yes,3,Yes,Yes,DSL,Yes,No,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,19.8,59.4,Yes
+C010,Male,1,No,No,50,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,No,One year,No,Mailed check,85.5,4275.5,No
